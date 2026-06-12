@@ -1,0 +1,15 @@
+.list-header {
+  padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.list-header__title {
+  font-family: var(--font-family-heading);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.list-header__description {
+  margin-top: var(--spacing-sm);
+  font-size: 14px;
+}

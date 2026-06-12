@@ -1,0 +1,52 @@
+:root {
+  /* RxMen design tokens */
+  --color-navy: #1f2235;
+  --color-navy-70: #1f2235b2;
+  --color-white: #ffffff;
+  --color-white-75: #ffffffbf;
+  --color-white-30: #ffffff4d;
+  /* --color-peach: #fee3dc; */
+   --color-peach: linear-gradient(
+    180deg,
+    #FEE7E0 0%,
+    #FDEBE5 50%,
+    #FEEFE9 100%
+  );
+  --color-peach-soft: #fee1db;
+  --color-cream: #fdf6f0;
+  --color-cream-30: #fafafa4d;
+  --color-orange: #ffa053;
+  --color-black: #000000;
+  --color-black-30: #0000004d;
+
+  --gradient-navy: linear-gradient(0deg, #1f2235 9.78%, #5b639b 128.48%);
+  --gradient-overlay-tr: linear-gradient(
+    133.07deg,
+    rgba(0, 0, 0, 0) 65.7%,
+    rgba(0, 0, 0, 0.63) 88.96%
+  );
+  --gradient-overlay-bl: linear-gradient(
+    236.77deg,
+    rgba(0, 0, 0, 0) 43.3%,
+    rgba(0, 0, 0, 0.63) 82.77%
+  );
+
+  --font-family-base: 'Segoe UI', system-ui, Roboto, sans-serif;
+  --font-family-serif: 'Georgia', 'Times New Roman', serif;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  --header-height: 72px;
+
+  --transition-step: 900ms;
+  --ease-step: cubic-bezier(0.4, 0, 0.2, 1);
+}

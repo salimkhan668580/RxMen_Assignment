@@ -1,0 +1,134 @@
+.site-header {
+  --header-height: 72px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--spacing-lg);
+  height: var(--header-height);
+  padding: 0 clamp(20px, 4vw, 56px);
+}
+
+.site-header--light {
+  background: #CCBFBC;
+}
+
+.site-header--glass {
+  background: var(--color-black-30);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.site-header__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--color-white);
+  box-shadow: 0 2px 8px rgba(31, 34, 53, 0.08);
+  text-decoration: none;
+}
+
+.site-header__logo svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--color-navy);
+}
+
+.site-header--light .site-header__logo {
+  background: var(--color-white);
+}
+
+.site-header--glass .site-header__logo {
+  background: var(--color-white);
+}
+
+.site-header__nav {
+  justify-self: center;
+}
+
+.site-header__nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 32px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header__nav-link {
+  color: var(--color-navy);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.site-header__nav-link:hover {
+  opacity: 0.65;
+}
+
+.site-header--glass .site-header__nav-link {
+  color: var(--color-white-75);
+}
+
+.site-header__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid var(--color-navy);
+  border-radius: var(--radius-pill);
+  color: var(--color-navy);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.site-header__cta:hover {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+.site-header--glass .site-header__cta {
+  border-color: var(--color-white-75);
+  color: var(--color-white);
+}
+
+.site-header--glass .site-header__cta:hover {
+  background: var(--color-white);
+  color: var(--color-navy);
+}
+
+@media (max-width: 960px) {
+  .site-header {
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+    height: auto;
+    padding-block: 16px;
+  }
+
+  .site-header__nav {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+
+  .site-header__cta {
+    justify-self: end;
+  }
+}

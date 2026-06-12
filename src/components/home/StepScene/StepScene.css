@@ -1,0 +1,108 @@
+.step-scene {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+  /* Anchor the grow-from-center reveal at the middle of the frame */
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.step-scene:disabled {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Alignments */
+.step-scene--align-center {
+  left: 0;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.step-scene--align-left {
+  left: clamp(20px, 4vw, 56px);
+  right: auto;
+}
+
+.step-scene--align-right {
+  right: clamp(20px, 4vw, 56px);
+  left: auto;
+}
+
+/* Step-specific widths and aspect ratios to prevent vertical overflow */
+.step-scene--id-1 {
+  width: min(80vw, 1000px);
+  --aspect-ratio: 1.6;
+}
+
+.step-scene--id-2,
+.step-scene--id-3 {
+  width: min(96vw, 1300px);
+  --aspect-ratio: 2.458;
+}
+
+.step-scene--shape-rounded {
+  width: min(92vw, 1150px);
+  --aspect-ratio: 1.444;
+}
+
+.step-scene--shape-wide {
+  width: min(96vw, 1450px);
+  --aspect-ratio: 2.129;
+}
+
+.step-scene--shape-hero {
+  width: 100vw;
+  max-width: 100vw !important;
+}
+
+.step-scene {
+  max-width: calc((100svh - var(--header-height)) * var(--aspect-ratio));
+}
+
+/* Override max-width constraint for hero shape */
+.step-scene--shape-hero.step-scene {
+  max-width: 100vw !important;
+}
+
+.step-scene__frame {
+  width: 100%;
+  position: relative;
+  background: transparent;
+}
+
+.step-scene__image {
+  width: 100%;
+  height: auto;
+  max-height: calc(100svh - var(--header-height));
+  object-fit: contain;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Override image behavior for hero shape to take 100% width */
+.step-scene--shape-hero .step-scene__image {
+  width: 100vw;
+  max-width: 100vw !important;
+  max-height: calc(100svh - var(--header-height));
+  object-fit: cover;
+}
+
+.step-scene--idle {
+  z-index: 1;
+}
+
+.step-scene--exit {
+  z-index: 1;
+  pointer-events: none;
+}
+
+.step-scene--enter-active {
+  z-index: 2;
+}
